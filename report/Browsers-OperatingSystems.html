@@ -1,0 +1,1696 @@
+
+
+<table width="0" border="0" cellspacing="8" cellpadding="0">
+<tr>
+	<td width="20%" valign="top">
+<font face="tahoma,verdana,helvetica" size="2">
+<!--  define link1=<a href="%s.html">%s Report</a> -->
+<!--  define link2=<a href="%s.html" _arget=reportstat> %s </a><br>
+  -->
+<!--  define link3=<a href="%s.html">-->
+<!--  define thumblink2=<img src="%s_t.jpg" alt="%s report thumbnail" border="0"></a> -->
+
+
+<!-- copyimage="header_bg.jpg" -->
+<!-- copyimage="header_bgs.jpg" -->
+
+<html>
+<head>
+<title>Site Analysis Report</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta http-equiv="Expires" content="0">
+<style type="text/css">
+
+body
+{
+	font-size: 10px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	background-color: #ffffff;
+	text-align: left;
+	vertical-align: top;
+}
+
+a
+{
+color: #000000;
+}
+
+table
+{
+	font-size: 10px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	vertical-align: top;
+}
+
+td {	vertical-align: top;	}
+
+table.catTable
+{
+	width: 211;
+	vertical-align: top;
+}
+
+td.catLinkHead
+{
+	text-align: right;
+	font-weight: bold;
+	font-size: 12px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+a.topLink
+{
+	color: #ffffff;
+	text-decoration: none;
+}
+
+a.summHeader
+{
+	font-size: 11px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #ffffff;
+	text-align: left;
+}
+
+th.default
+{
+	text-align: left;
+	text-decoration: none;
+	font-size: 11px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	padding: 0.2em;
+	color: #000033;
+}
+
+
+
+td.catHeadLeft
+{
+	width: 280;
+	text-align: left;
+	background-color: #0099CC;
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+
+
+table.catBoxShell
+{
+	width: 199;
+	border-style: none;
+	border-top-width: 1;
+	border-bottom-width: 3;
+	border-left-width: 1;
+	border-right-width: 3;
+	border-color: #000066;
+	margin: 0px 0px;
+	vertical-align: top;
+}
+
+table.catBoxHead
+{
+	width: 211;
+	height: 15;
+	border-style: solid;
+	border-top-width: 0;
+	border-bottom-width: 1;
+	border-left-width: 0;
+	border-right-width: 0;
+	border-color: #000033;
+	margin: 0em;
+	background-color: #677cc6;
+	background-image: url(header_bg.jpg); background-repeat: repeat.jpg; 
+
+}
+
+
+td.catBoxTitle_A
+{
+	width: 196;
+	text-align: left;
+	font-size: 12px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+
+table.catBox
+{
+	width: 211;
+	border-style: solid;
+	/* border-width: 1, 3, 3, 1; */
+	border-top-width: 0;
+	border-bottom-width: 1;
+	border-left-width: 0;
+	border-right-width: 0;
+	border-color: #000066;
+	margin: 0em;
+	vertical-align: top;
+}
+
+table.catBox2
+{
+	width: 211;
+	border-style: solid;
+	border-top-width: 0;
+	border-bottom-width: 0;
+	border-left-width: 0;
+	border-right-width: 0;
+	border-color: #000066;
+	margin: 0em;
+	vertical-align: top;
+}
+
+td.cat_A
+{
+	width: 210;
+	text-align: left;
+	font-size: 11px;
+	font-family: Tohoma, Arial, Helvetica, sans-serif;
+	color: #000066;
+	padding: 0.2em;
+	vertical-align: top;
+}
+
+
+table.summMain
+{
+	width: 400;
+	padding: 0.0em;
+}
+
+table.summCatLink
+{
+	width: 180;
+	padding: 0.0em;
+}
+
+td.catLink
+{
+	width: 180;
+	text-align: right;
+	font-size: 11px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	color: #000033;
+	padding: 0.2em;
+	vertical-align: top;
+}
+
+
+</style>
+</head>
+
+<body>
+<div align="left"> <br>
+  <table class="catBoxShell">
+    <tr>
+      <td> 
+        <table class="catBoxHead">
+          <tr> 
+            <td class="catBoxTitle_A">Quick Links</td>
+          </tr>
+        </table>
+        <table class="catBox2">
+          <tr> 
+		  
+            <td class="cat_A">
+
+			<!-- if statReported=Summary-->
+			<B><I>Summary Details</I></B><br>
+              <A HREF=index.html                     >Summary</A><br>
+			<br>
+			
+
+			
+
+			
+
+			 <B><I>Server</I></B><br>
+              <a href="Pages.html" _arget=reportstat> Pages </a><br>
+  <a href="PagesHistory.html" _arget=reportstat> Pages History </a><br>
+  <a href="Pages(LeastVisited).html" _arget=reportstat> Pages Least Visited </a><br>
+  <a href="EntryPages.html" _arget=reportstat> Entry Pages </a><br>
+  <a href="EntryPagesHistory.html" _arget=reportstat> Entry Pages History </a><br>
+  <a href="ExitPages.html" _arget=reportstat> Exit Pages </a><br>
+  <a href="ExitPagesHistory.html" _arget=reportstat> Exit Pages History </a><br>
+  <a href="Directories.html" _arget=reportstat> Directories </a><br>
+  <a href="TopLevelDirectories.html" _arget=reportstat> Top Level Directories </a><br>
+  <a href="TopLevelDirectoriesHistory.html" _arget=reportstat> Top Level Directories History </a><br>
+  <a href="URLs.html" _arget=reportstat> URLs </a><br>
+  <a href="MeanPath.html" _arget=reportstat> Mean Paths </a><br>
+  <a href="FileTypes.html" _arget=reportstat> File Types </a><br>
+   
+			<br>
+			
+
+			 <B><I>Demographics</I></B><br>
+              <a href="Visitors.html" _arget=reportstat> Visitors </a><br>
+  <a href="VisitorsHistory.html" _arget=reportstat> Visitors History </a><br>
+  <a href="VisitorsClickStream.html" _arget=reportstat> Visitors Click Stream </a><br>
+  <a href="AuthenticatedUsers.html" _arget=reportstat> Authenticated Users </a><br>
+  <a href="AuthenticatedUsersHistory.html" _arget=reportstat> Authenticated Users History </a><br>
+  <a href="AuthenticatedUsersClickStream.html" _arget=reportstat> Authenticated Users Click Stream </a><br>
+  <a href="Domains.html" _arget=reportstat> Domains </a><br>
+  <a href="Countries.html" _arget=reportstat> Countries </a><br>
+  <a href="WorldRegion.html" _arget=reportstat> World Regions </a><br>
+  <a href="Organizations.html" _arget=reportstat> Organizations </a><br>
+  <a href="SessionDistribution.html" _arget=reportstat> Session Distribution </a><br>
+   
+			<br>
+			
+
+			 <B><I>Diagnostic</I></B><br>
+              <a href="ServerErrors.html" _arget=reportstat> Server Errors </a><br>
+  <a href="ServerErrorsHistory.html" _arget=reportstat> Server Errors History </a><br>
+  <a href="FailedURLs.html" _arget=reportstat> Failed URLs </a><br>
+  <a href="FailedURLsHistory.html" _arget=reportstat> Failed URLs History </a><br>
+  <a href="PagesContainingBrokenLinks.html" _arget=reportstat> Pages Containing Broken Links </a><br>
+   
+			<br>
+			
+
+			 <B><I>Marketing</I></B><br>
+              <a href="Circulation.html" _arget=reportstat> Circulation Frequency </a><br>
+  <a href="Loyalty.html" _arget=reportstat> Loyalty </a><br>
+  <a href="TimeOnline.html" _arget=reportstat> Time Online </a><br>
+   
+			<br>
+			
+
+			
+
+			 <B><I>Traffic</I></B><br>
+              <a href="Hourly.html" _arget=reportstat> Hourly </a><br>
+  <a href="HourlyHistory.html" _arget=reportstat> Hourly History </a><br>
+  <a href="Daily.html" _arget=reportstat> Daily </a><br>
+  <a href="Weekly.html" _arget=reportstat> Weekly </a><br>
+  <a href="TimeSlot.html" _arget=reportstat> Timeslot Analysis </a><br>
+   
+			<br>
+			
+
+			 <B><I>Referrals</I></B><br>
+              <a href="ReferralURLs.html" _arget=reportstat> Referrals </a><br>
+  <a href="ReferralSites.html" _arget=reportstat> Referral Sites </a><br>
+  <a href="ReferralSitesHistory.html" _arget=reportstat> Referral Sites History </a><br>
+   
+			<br>
+			
+
+			 <B><I>Systems</I></B><br>
+              <a href="Browsers.html" _arget=reportstat> Browsers </a><br>
+  <a href="BrowsersHistory.html" _arget=reportstat> Browsers History </a><br>
+  <a href="Browsers-OperatingSystems.html" _arget=reportstat> Browsers / Operating Systems </a><br>
+  <a href="OperatingSystems.html" _arget=reportstat> Operating Systems </a><br>
+  <a href="OperatingSystemsHistory.html" _arget=reportstat> Operating Systems History </a><br>
+  <a href="UnrecognizedAgents.html" _arget=reportstat> Unrecognized Agents </a><br>
+   
+			<br>
+			
+
+			
+
+
+              
+              </td>
+          </tr>
+          <!-- END DETAILED CLUSTERS REPORTS SECTION --> 
+        </table>
+        </tr>
+  </table>
+  <br>
+</div>
+<p align="left"> Copyright &copy; <a href="http://www.quest.com/">Quest Software</a><BR> 
+  1997-2002. 
+</body>
+</html>
+
+
+</td>
+<!-- DATA END -->
+
+	<td width="80%" valign="top">
+<!-- DATA START -->
+<font face="tahoma,verdana,helvetica" size="2">
+<html>
+<head>
+<meta name="Generator" content="Funnel Web Analyzer Enterprise 5.F (Build 848 - Built on Apr 28 2003 17:58:10) [Windows], FWP-9999">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<meta http-equiv="Expires" content="0">
+<title>proxy_error_log.2.gz  Browsers / Operating Systems</title>
+</head>
+
+<CENTER><BODY bgcolor=#ffffff text=#000000 link=#0000ff alink=#ff0088 vlink=#ff0000>
+<P ALIGN=CENTER>
+<A HREF=http://www.quest.com/>
+<IMG SRC="FunnelWeb.gif" ALIGN="BOTTOM" border=0></A>
+<BR>
+</P>
+<!-- 
+	Total Requests = 3401
+	Total Data In = 801097
+	time taken = 0.05
+	startTime = 1743656794
+	lastTime = 1744123757
+
+	Logformat = NCSA Extended
+	Host = proxy_error_log.2.gz
+
+-->
+<img src="Browsers-OperatingSystems.gif" alt="Browser Graph"><table border="0" cellspacing="0" cellpadding="2" width=600>
+<TD colspan=1 align=right valign=top>
+	<a href="Browsers-OperatingSystems.html#HELPCARD">
+	<img src="Help.gif" alt="Go the Help Card." border=0>
+	</a>
+</TD>
+</table>
+<br>
+<br>
+
+<!-- Total Units = 50 (bytes=4200) / 90 (7560) -->
+
+<table border="0" width="600" cellspacing="0" cellpadding="0">
+<tr>
+	<td bgcolor=black>
+<table border="0" width=100% cellspacing=1 cellpadding="0">
+<tr>
+	<td bgcolor=white>
+<table border="0" width=100% cellspacing=1 cellpadding="2" >
+<tr bgcolor="#999999">
+<th colspan="12" align=left><font face="tahoma,verdana,helvetica" size="2">
+<font size="3">Browsers / Operating Systems</font></th>
+</tr>
+
+<tr bgcolor="#cccccc">
+<th>&nbsp; </th><th><font face="tahoma,verdana,helvetica" size="2">
+Browser</th><th><font face="tahoma,verdana,helvetica" size="2">
+Hits</th><th><font face="tahoma,verdana,helvetica" size="2">
+%</th><th><font face="tahoma,verdana,helvetica" size="2">
+Bytes</th><th><font face="tahoma,verdana,helvetica" size="2">
+%</th><th><font face="tahoma,verdana,helvetica" size="2">
+Win</th><th><font face="tahoma,verdana,helvetica" size="2">
+Mac</th><th><font face="tahoma,verdana,helvetica" size="2">
+Unix</th><th><font face="tahoma,verdana,helvetica" size="2">
+Visitors</th><th><font face="tahoma,verdana,helvetica" size="2">
+Pages</th><th><font face="tahoma,verdana,helvetica" size="2">
+Errors</th></tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 134.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+656</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;21.0%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+4.4MB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;16.7%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+535</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+101</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+22</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+287</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+18</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 135.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+499</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;16.0%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+3.7MB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;14.2%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+496</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+14</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+193</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 18.3</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+401</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;12.8%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+5.6MB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;21.5%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+401</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+13</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+68</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 21.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+322</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;10.3%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+513.1kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;1.91%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+322</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+178</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Netscape 5.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+290</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;9.29%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2.9MB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;11.1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+33</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+235</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 13.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+238</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;7.62%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+1.5MB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;5.77%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+238</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+89</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+234</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 94.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+145</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;4.64%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+1.5MB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;5.55%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+72</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+72</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+41</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+8</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 116.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+129</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;4.13%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+3.0MB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;11.4%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+127</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 2.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+78</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;2.50%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+534.6kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;1.99%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+46</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+10</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 133.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+57</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;1.83%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+425.3kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;1.58%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+47</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+12</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+11</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 95.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+48</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;1.54%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+29.8kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+48</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+12</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+12</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 61.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+43</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;1.38%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+988.7kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;3.68%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+43</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+13</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 128.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+39</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;1.25%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+505.3kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;1.88%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+39</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+14</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 78.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+23</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+25.0kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+23</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+15</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 1.3</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+18</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+38.4kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+18</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+14</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+16</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 114.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+14</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+275.9kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;1.03%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+12</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+17</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 132.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+12</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+65.3kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+12</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+18</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 131.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+11</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+12.4kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+8</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+11</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+19</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 66.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+10</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+26.5kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+20</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 126.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+9</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+89.0kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+21</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 11.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+8</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+26.4kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+8</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+8</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+22</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 4.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+13.4kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+23</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 129.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+9.3kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+24</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 73.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+13.4kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+25</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 50.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+5</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+13.2kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+26</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 104.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+5</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+4.1kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+27</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 122.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+4</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+7.3kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+28</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 1.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+4</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+3.9kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+29</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 115.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+3</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6.7kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+30</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 91.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+3</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6.7kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+31</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 87.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6.5kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+32</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 65.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6.5kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+33</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 42.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2.0kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+34</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 24.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6.5kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+35</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 118.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6.5kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+36</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 99.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2.0kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+37</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 102.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6.5kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+38</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 9.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6.5kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+39</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 1.4</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+6.5kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+40</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+Mozilla 121.0</td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+2</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+1.2kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#cccccc">
+<th>&nbsp; </th><th><font face="tahoma,verdana,helvetica" size="2">
+Subtotals</th>	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+3,112</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;99.7%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+26.2MB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;100.0%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1,559</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+967</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+224</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+258</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1,467</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+59</td>
+</tr>
+
+<tr bgcolor="#cccccc">
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+10</td>
+<th><font face="tahoma,verdana,helvetica" size="2">
+Others</th>	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+10</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+5.6kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;&lt;1%</font></TD></TR></TABLE></td>
+<th><font face="tahoma,verdana,helvetica" size="2">
+Others</th><th><font face="tahoma,verdana,helvetica" size="2">
+Others</th><th><font face="tahoma,verdana,helvetica" size="2">
+Others</th>	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#99cccc">
+<th>&nbsp; </th><th><font face="tahoma,verdana,helvetica" size="2">
+Average</th>	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+62</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;1.99%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+536.9kB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;2.00%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+31</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+19</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+29</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#99cccc">
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+50</td>
+<th><font face="tahoma,verdana,helvetica" size="2">
+Totals</th>	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+3,122</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;100.0%</font></TD></TR></TABLE></td>
+	<td align="right" colspan="2"><font face="tahoma,verdana,helvetica" size="2">
+<TABLE width=100% cellspacing=0 cellpadding=0><TR><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+26.2MB</TD><TD align=right width=50%><font face="tahoma,verdana,helvetica" size="2">
+<font size="-4">&nbsp;&nbsp;&nbsp;100%</font></TD></TR></TABLE></td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1,559</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+967</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+224</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+268</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1,472</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+59</td>
+</tr>
+
+</table>
+</table>
+</table>
+<table border="0" cellspacing="0" cellpadding="2" width=600>
+<TD colspan=1 align=right valign=top>
+	<a href="Browsers-OperatingSystems.html#HELPCARD">
+	<img src="Help.gif" alt="Go the Help Card." border=0>
+	</a>
+</TD>
+</table>
+<br>
+
+<!-- Start-HelpCard -->
+
+<a name="HELPCARD"></a>
+<center>
+<table border="0" width="600" cellspacing="0" cellpadding="0">
+<tr>
+	<td bgcolor=black>
+<table border="0" width=100% cellspacing=1 cellpadding="0">
+<tr>
+	<td bgcolor=white>
+<table border="0" width=100% cellspacing=1 cellpadding="2" >
+<tr bgcolor="#999999">
+<th align=left><font face="tahoma,verdana,helvetica" size="2">
+<font size="3">Help Card: <b>Browsers / Operating Systems</b></font></th>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<TD colspan=1>
+	<table width=100% cellspacing=0 cellpadding=0><tr>
+		<TD colspan=1 align=left valign=top width=5%><img src="OverviewIcon.gif" alt="Report Overview"></TD>
+		<TD colspan=1 align=left width=95%><font face="tahoma,verdana,helvetica" size="2">This report shows the web browsers (and their version number) being used by site visitors to make hits to your site, along with the operating system they are running on. By knowing the most popular browser types, you can determine the feasibility and appropriateness of using browser-specific features in your web content, such as frames, javascript or cascading style sheets. 
+<br>
+<br>Additionally, there may be operating system-specific issues that need to be taken into consideration. Furthermore, different operating systems tend to represent different types of visitors, which should be taken into consideration when planning future site content.
+<br>
+<br></font></TD>
+	</tr></table>
+	</TD>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<TD colspan=1>
+	<table width=100% cellspacing=0 cellpadding=0><tr>
+		<TD colspan=1 align=left valign=top width=5%><img src="GraphIcon.gif" alt="Graph Description"></TD>
+		<TD colspan=1 align=left width=95%><font face="tahoma,verdana,helvetica" size="2"><b>Vertical axis:</b> Hits (default sorting).
+<br>Hits that were made by a visitor using the corresponding browser / operating system combination. Changing the sorting options in <i>Settings > Statistics</i> will alter the horizontal axis to the new sort method. This report can be sorted/graphed by hits, bytes, visitors, pages or errors.
+<br>
+<br><b>Horizontal axis:</b> Browser. 
+<br>Name of the web browser being analyzed, along with its version number.
+<br>
+<br><b>Colored bars:</b>
+<br>Representative of the three main operating systems: Windows, Macintosh and Unix. The colors correspond with the key in the top-right corner of the graph.
+<br>
+<br></font></TD>
+	</tr></table>
+	</TD>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<TD colspan=1>
+	<table width=100% cellspacing=0 cellpadding=0><tr>
+		<TD colspan=1 align=left valign=top width=5%><img src="TableIcon.gif" alt="Table Description"></TD>
+		<TD colspan=1 align=left width=95%><font face="tahoma,verdana,helvetica" size="2"><b>Browser:</b>
+<br>Name of the web browser being analyzed, along with its version number.
+<br>
+<br><b>Hits (%):</b>
+<br>Total number of hits to the site by visitors using the corresponding browser. (Percentage as a proportion of hits from all browsers.)
+<br>
+<br><b>Bytes (%):</b>
+<br>Raw bytes transferred as a result of hits to the site by visitors using the corresponding browser. (Percentage as a proportion of bytes transferred from all browsers.)
+<br>
+<br><b>Win:</b>
+<br>Number of hits to the site by visitors using the corresponding web browser on a Windows operating system.
+<br>
+<br><b>Mac:</b>
+<br>Number of hits to the site by visitors using the corresponding web browser on a Macintosh operating system.
+<br>
+<br><b>Unix:</b>
+<br>Number of hits to the site by visitors using the corresponding web browser on a Unix operating system.
+<br>
+<br><b>Visitors:</b>
+<br>Number of site visitors who used the corresponding browser. This figure includes repeat visitors, so the total amount may appear higher than expected. 
+<br>
+<br><b>Pages:</b>
+<br>Number of pages viewed using the corresponding browser.
+<br>
+<br><b>Errors:</b>
+<br>Number of server errors generated as a result of hits to the site by visitors using the corresponding  browser.
+<br></font></TD>
+	</tr></table>
+	</TD>
+</tr>
+
+</table>
+</table>
+</table>
+<table border="0" cellspacing="0" cellpadding="2" width=600>
+<TD colspan=1 align=right valign=top>
+	<a href="Browsers-OperatingSystems.html">
+	<img src="Top.gif" alt="Go back to the top." border=0>
+	</a>
+</TD>
+</table>
+</center>
+
+<!-- End-HelpCard -->
+
+<br>
+</tr>
+<!-- ROW END -->
+</table>
+<P ALIGN=CENTER>
+<FONT SIZE=-2>
+Copyright &copy; <A HREF=http://www.quest.com/>Quest Software</A>
+, 1997-2002</FONT>
+</BODY></HTML>

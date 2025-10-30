@@ -1,0 +1,4848 @@
+
+
+<table width="0" border="0" cellspacing="8" cellpadding="0">
+<tr>
+	<td width="20%" valign="top">
+<font face="tahoma,verdana,helvetica" size="2">
+<!--  define link1=<a href="%s.html">%s Report</a> -->
+<!--  define link2=<a href="%s.html" _arget=reportstat> %s </a><br>
+  -->
+<!--  define link3=<a href="%s.html">-->
+<!--  define thumblink2=<img src="%s_t.jpg" alt="%s report thumbnail" border="0"></a> -->
+
+
+<!-- copyimage="header_bg.jpg" -->
+<!-- copyimage="header_bgs.jpg" -->
+
+<html>
+<head>
+<title>Site Analysis Report</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta http-equiv="Expires" content="0">
+<style type="text/css">
+
+body
+{
+	font-size: 10px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	background-color: #ffffff;
+	text-align: left;
+	vertical-align: top;
+}
+
+a
+{
+color: #000000;
+}
+
+table
+{
+	font-size: 10px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	vertical-align: top;
+}
+
+td {	vertical-align: top;	}
+
+table.catTable
+{
+	width: 211;
+	vertical-align: top;
+}
+
+td.catLinkHead
+{
+	text-align: right;
+	font-weight: bold;
+	font-size: 12px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+a.topLink
+{
+	color: #ffffff;
+	text-decoration: none;
+}
+
+a.summHeader
+{
+	font-size: 11px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #ffffff;
+	text-align: left;
+}
+
+th.default
+{
+	text-align: left;
+	text-decoration: none;
+	font-size: 11px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	padding: 0.2em;
+	color: #000033;
+}
+
+
+
+td.catHeadLeft
+{
+	width: 280;
+	text-align: left;
+	background-color: #0099CC;
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+
+
+table.catBoxShell
+{
+	width: 199;
+	border-style: none;
+	border-top-width: 1;
+	border-bottom-width: 3;
+	border-left-width: 1;
+	border-right-width: 3;
+	border-color: #000066;
+	margin: 0px 0px;
+	vertical-align: top;
+}
+
+table.catBoxHead
+{
+	width: 211;
+	height: 15;
+	border-style: solid;
+	border-top-width: 0;
+	border-bottom-width: 1;
+	border-left-width: 0;
+	border-right-width: 0;
+	border-color: #000033;
+	margin: 0em;
+	background-color: #677cc6;
+	background-image: url(header_bg.jpg); background-repeat: repeat.jpg; 
+
+}
+
+
+td.catBoxTitle_A
+{
+	width: 196;
+	text-align: left;
+	font-size: 12px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+
+table.catBox
+{
+	width: 211;
+	border-style: solid;
+	/* border-width: 1, 3, 3, 1; */
+	border-top-width: 0;
+	border-bottom-width: 1;
+	border-left-width: 0;
+	border-right-width: 0;
+	border-color: #000066;
+	margin: 0em;
+	vertical-align: top;
+}
+
+table.catBox2
+{
+	width: 211;
+	border-style: solid;
+	border-top-width: 0;
+	border-bottom-width: 0;
+	border-left-width: 0;
+	border-right-width: 0;
+	border-color: #000066;
+	margin: 0em;
+	vertical-align: top;
+}
+
+td.cat_A
+{
+	width: 210;
+	text-align: left;
+	font-size: 11px;
+	font-family: Tohoma, Arial, Helvetica, sans-serif;
+	color: #000066;
+	padding: 0.2em;
+	vertical-align: top;
+}
+
+
+table.summMain
+{
+	width: 400;
+	padding: 0.0em;
+}
+
+table.summCatLink
+{
+	width: 180;
+	padding: 0.0em;
+}
+
+td.catLink
+{
+	width: 180;
+	text-align: right;
+	font-size: 11px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	color: #000033;
+	padding: 0.2em;
+	vertical-align: top;
+}
+
+
+</style>
+</head>
+
+<body>
+<div align="left"> <br>
+  <table class="catBoxShell">
+    <tr>
+      <td> 
+        <table class="catBoxHead">
+          <tr> 
+            <td class="catBoxTitle_A">Quick Links</td>
+          </tr>
+        </table>
+        <table class="catBox2">
+          <tr> 
+		  
+            <td class="cat_A">
+
+			<!-- if statReported=Summary-->
+			<B><I>Summary Details</I></B><br>
+              <A HREF=index.html                     >Summary</A><br>
+			<br>
+			
+
+			
+
+			
+
+			 <B><I>Server</I></B><br>
+              <a href="Pages.html" _arget=reportstat> Pages </a><br>
+  <a href="PagesHistory.html" _arget=reportstat> Pages History </a><br>
+  <a href="Pages(LeastVisited).html" _arget=reportstat> Pages Least Visited </a><br>
+  <a href="EntryPages.html" _arget=reportstat> Entry Pages </a><br>
+  <a href="EntryPagesHistory.html" _arget=reportstat> Entry Pages History </a><br>
+  <a href="ExitPages.html" _arget=reportstat> Exit Pages </a><br>
+  <a href="ExitPagesHistory.html" _arget=reportstat> Exit Pages History </a><br>
+  <a href="Directories.html" _arget=reportstat> Directories </a><br>
+  <a href="TopLevelDirectories.html" _arget=reportstat> Top Level Directories </a><br>
+  <a href="TopLevelDirectoriesHistory.html" _arget=reportstat> Top Level Directories History </a><br>
+  <a href="URLs.html" _arget=reportstat> URLs </a><br>
+  <a href="MeanPath.html" _arget=reportstat> Mean Paths </a><br>
+  <a href="FileTypes.html" _arget=reportstat> File Types </a><br>
+   
+			<br>
+			
+
+			 <B><I>Demographics</I></B><br>
+              <a href="Visitors.html" _arget=reportstat> Visitors </a><br>
+  <a href="VisitorsHistory.html" _arget=reportstat> Visitors History </a><br>
+  <a href="VisitorsClickStream.html" _arget=reportstat> Visitors Click Stream </a><br>
+  <a href="AuthenticatedUsers.html" _arget=reportstat> Authenticated Users </a><br>
+  <a href="AuthenticatedUsersHistory.html" _arget=reportstat> Authenticated Users History </a><br>
+  <a href="AuthenticatedUsersClickStream.html" _arget=reportstat> Authenticated Users Click Stream </a><br>
+  <a href="Domains.html" _arget=reportstat> Domains </a><br>
+  <a href="Countries.html" _arget=reportstat> Countries </a><br>
+  <a href="WorldRegion.html" _arget=reportstat> World Regions </a><br>
+  <a href="Organizations.html" _arget=reportstat> Organizations </a><br>
+  <a href="SessionDistribution.html" _arget=reportstat> Session Distribution </a><br>
+   
+			<br>
+			
+
+			 <B><I>Diagnostic</I></B><br>
+              <a href="ServerErrors.html" _arget=reportstat> Server Errors </a><br>
+  <a href="ServerErrorsHistory.html" _arget=reportstat> Server Errors History </a><br>
+  <a href="FailedURLs.html" _arget=reportstat> Failed URLs </a><br>
+  <a href="FailedURLsHistory.html" _arget=reportstat> Failed URLs History </a><br>
+  <a href="PagesContainingBrokenLinks.html" _arget=reportstat> Pages Containing Broken Links </a><br>
+   
+			<br>
+			
+
+			 <B><I>Marketing</I></B><br>
+              <a href="Circulation.html" _arget=reportstat> Circulation Frequency </a><br>
+  <a href="Loyalty.html" _arget=reportstat> Loyalty </a><br>
+  <a href="TimeOnline.html" _arget=reportstat> Time Online </a><br>
+   
+			<br>
+			
+
+			
+
+			 <B><I>Traffic</I></B><br>
+              <a href="Hourly.html" _arget=reportstat> Hourly </a><br>
+  <a href="HourlyHistory.html" _arget=reportstat> Hourly History </a><br>
+  <a href="Daily.html" _arget=reportstat> Daily </a><br>
+  <a href="Weekly.html" _arget=reportstat> Weekly </a><br>
+  <a href="TimeSlot.html" _arget=reportstat> Timeslot Analysis </a><br>
+   
+			<br>
+			
+
+			 <B><I>Referrals</I></B><br>
+              <a href="ReferralURLs.html" _arget=reportstat> Referrals </a><br>
+  <a href="ReferralSites.html" _arget=reportstat> Referral Sites </a><br>
+  <a href="ReferralSitesHistory.html" _arget=reportstat> Referral Sites History </a><br>
+   
+			<br>
+			
+
+			 <B><I>Systems</I></B><br>
+              <a href="Browsers.html" _arget=reportstat> Browsers </a><br>
+  <a href="BrowsersHistory.html" _arget=reportstat> Browsers History </a><br>
+  <a href="Browsers-OperatingSystems.html" _arget=reportstat> Browsers / Operating Systems </a><br>
+  <a href="OperatingSystems.html" _arget=reportstat> Operating Systems </a><br>
+  <a href="OperatingSystemsHistory.html" _arget=reportstat> Operating Systems History </a><br>
+  <a href="UnrecognizedAgents.html" _arget=reportstat> Unrecognized Agents </a><br>
+   
+			<br>
+			
+
+			
+
+
+              
+              </td>
+          </tr>
+          <!-- END DETAILED CLUSTERS REPORTS SECTION --> 
+        </table>
+        </tr>
+  </table>
+  <br>
+</div>
+<p align="left"> Copyright &copy; <a href="http://www.quest.com/">Quest Software</a><BR> 
+  1997-2002. 
+</body>
+</html>
+
+
+</td>
+<!-- DATA END -->
+
+	<td width="80%" valign="top">
+<!-- DATA START -->
+<font face="tahoma,verdana,helvetica" size="2">
+<html>
+<head>
+<meta name="Generator" content="Funnel Web Analyzer Enterprise 5.F (Build 848 - Built on Apr 28 2003 17:58:10) [Windows], FWP-9999">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<meta http-equiv="Expires" content="0">
+<title>proxy_error_log.2.gz  Timeslot Analysis</title>
+</head>
+
+<CENTER><BODY bgcolor=#ffffff text=#000000 link=#0000ff alink=#ff0088 vlink=#ff0000>
+<P ALIGN=CENTER>
+<A HREF=http://www.quest.com/>
+<IMG SRC="FunnelWeb.gif" ALIGN="BOTTOM" border=0></A>
+<BR>
+</P>
+<!-- 
+	Total Requests = 3401
+	Total Data In = 801097
+	time taken = 0.05
+	startTime = 1743656794
+	lastTime = 1744123757
+
+	Logformat = NCSA Extended
+	Host = proxy_error_log.2.gz
+
+-->
+<img src="TimeSlot.gif" alt="Time Stamp Graph"><table border="0" cellspacing="0" cellpadding="2" width=600>
+<TD colspan=1 align=right valign=top>
+	<a href="TimeSlot.html#HELPCARD">
+	<img src="Help.gif" alt="Go the Help Card." border=0>
+	</a>
+</TD>
+</table>
+<br>
+<br>
+
+<!-- Total Units = 288 (bytes=24192) / 300 (25200) -->
+
+<table border="0" width="600" cellspacing="0" cellpadding="0">
+<tr>
+	<td bgcolor=black>
+<table border="0" width=100% cellspacing=1 cellpadding="0">
+<tr>
+	<td bgcolor=white>
+<table border="0" width=100% cellspacing=1 cellpadding="2" >
+<tr bgcolor="#999999">
+<th colspan="6" align=left><font face="tahoma,verdana,helvetica" size="2">
+<font size="3">Timeslot Analysis</font></th>
+</tr>
+
+<tr bgcolor="#cccccc">
+<th>&nbsp; </th><th><font face="tahoma,verdana,helvetica" size="2">
+Time Stamp</th><th><font face="tahoma,verdana,helvetica" size="2">
+Visitors</th><th><font face="tahoma,verdana,helvetica" size="2">
+Sessions</th><th><font face="tahoma,verdana,helvetica" size="2">
+Pages</th><th><font face="tahoma,verdana,helvetica" size="2">
+Errors</th></tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:00 - 00:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:05 - 00:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:10 - 00:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:15 - 00:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:20 - 00:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:25 - 00:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:30 - 00:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+8</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:35 - 00:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:40 - 00:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+10</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:45 - 00:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+11</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:50 - 00:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+12</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+00:55 - 01:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+13</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:00 - 01:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+14</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:05 - 01:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+15</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:10 - 01:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+16</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:15 - 01:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+17</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:20 - 01:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+18</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:25 - 01:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+19</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:30 - 01:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+20</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:35 - 01:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+21</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:40 - 01:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+22</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:45 - 01:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+23</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:50 - 01:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+24</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+01:55 - 02:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+25</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:00 - 02:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+26</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:05 - 02:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+27</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:10 - 02:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+28</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:15 - 02:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+29</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:20 - 02:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+30</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:25 - 02:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+31</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:30 - 02:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+32</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:35 - 02:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+33</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:40 - 02:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+34</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:45 - 02:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+35</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:50 - 02:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+36</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+02:55 - 03:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+37</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:00 - 03:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+38</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:05 - 03:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+39</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:10 - 03:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+40</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:15 - 03:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+41</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:20 - 03:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+42</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:25 - 03:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+43</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:30 - 03:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+44</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:35 - 03:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+45</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:40 - 03:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+46</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:45 - 03:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+47</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:50 - 03:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+48</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+03:55 - 04:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+49</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:00 - 04:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+50</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:05 - 04:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+51</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:10 - 04:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+52</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:15 - 04:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+53</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:20 - 04:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+54</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:25 - 04:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+55</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:30 - 04:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+56</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:35 - 04:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+57</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:40 - 04:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+58</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:45 - 04:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+59</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:50 - 04:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+60</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+04:55 - 05:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+61</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:00 - 05:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+62</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:05 - 05:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+63</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:10 - 05:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+64</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:15 - 05:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+65</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:20 - 05:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+66</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:25 - 05:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+67</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:30 - 05:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+68</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:35 - 05:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+69</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:40 - 05:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+70</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:45 - 05:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+71</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:50 - 05:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+72</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+05:55 - 06:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+73</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:00 - 06:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+74</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:05 - 06:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+75</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:10 - 06:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+76</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:15 - 06:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+77</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:20 - 06:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+78</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:25 - 06:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+79</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:30 - 06:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+80</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:35 - 06:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+81</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:40 - 06:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+82</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:45 - 06:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+83</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:50 - 06:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+84</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+06:55 - 07:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+85</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:00 - 07:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+86</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:05 - 07:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+87</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:10 - 07:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+88</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:15 - 07:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+89</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:20 - 07:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+90</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:25 - 07:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+91</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:30 - 07:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+92</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:35 - 07:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+93</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:40 - 07:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+94</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:45 - 07:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+95</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:50 - 07:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+96</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+07:55 - 08:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+97</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:00 - 08:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+98</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:05 - 08:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+14</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+99</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:10 - 08:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+100</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:15 - 08:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+101</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:20 - 08:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+102</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:25 - 08:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+103</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:30 - 08:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+8</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+104</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:35 - 08:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+105</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:40 - 08:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+106</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:45 - 08:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+107</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:50 - 08:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+108</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+08:55 - 09:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+109</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:00 - 09:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+110</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:05 - 09:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+111</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:10 - 09:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+112</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:15 - 09:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+113</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:20 - 09:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+114</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:25 - 09:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+115</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:30 - 09:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+116</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:35 - 09:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+117</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:40 - 09:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+118</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:45 - 09:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+119</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:50 - 09:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+120</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+09:55 - 10:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+121</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:00 - 10:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+21</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+122</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:05 - 10:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+123</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:10 - 10:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+124</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:15 - 10:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+125</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:20 - 10:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+126</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:25 - 10:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+127</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:30 - 10:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+128</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:35 - 10:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+129</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:40 - 10:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+130</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:45 - 10:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+131</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:50 - 10:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+132</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+10:55 - 11:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+133</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:00 - 11:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+134</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:05 - 11:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+135</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:10 - 11:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+13</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+17</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+136</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:15 - 11:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+19</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+137</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:20 - 11:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+138</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:25 - 11:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+139</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:30 - 11:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+140</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:35 - 11:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+141</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:40 - 11:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+142</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:45 - 11:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+11</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+12</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+143</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:50 - 11:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+144</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+11:55 - 12:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+145</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:00 - 12:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+146</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:05 - 12:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+147</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:10 - 12:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+148</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:15 - 12:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+8</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+149</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:20 - 12:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+150</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:25 - 12:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+59</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+151</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:30 - 12:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+17</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+152</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:35 - 12:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+153</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:40 - 12:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+154</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:45 - 12:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+155</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:50 - 12:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+156</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+12:55 - 13:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+157</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:00 - 13:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+158</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:05 - 13:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+159</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:10 - 13:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+8</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+11</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+160</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:15 - 13:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+27</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+161</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:20 - 13:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+162</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:25 - 13:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+163</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:30 - 13:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+164</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:35 - 13:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+13</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+165</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:40 - 13:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+166</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:45 - 13:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+167</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:50 - 13:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+168</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+13:55 - 14:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+169</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:00 - 14:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+170</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:05 - 14:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+8</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+171</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:10 - 14:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+172</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:15 - 14:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+173</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:20 - 14:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+174</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:25 - 14:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+175</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:30 - 14:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+176</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:35 - 14:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+177</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:40 - 14:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+178</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:45 - 14:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+179</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:50 - 14:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+180</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+14:55 - 15:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+181</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:00 - 15:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+182</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:05 - 15:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+183</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:10 - 15:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+184</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:15 - 15:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+185</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:20 - 15:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+8</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+186</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:25 - 15:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+187</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:30 - 15:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+188</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:35 - 15:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+189</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:40 - 15:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+190</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:45 - 15:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+191</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:50 - 15:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+192</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+15:55 - 16:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+193</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:00 - 16:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+194</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:05 - 16:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+195</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:10 - 16:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+196</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:15 - 16:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+197</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:20 - 16:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+198</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:25 - 16:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+199</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:30 - 16:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+200</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:35 - 16:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+201</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:40 - 16:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+202</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:45 - 16:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+203</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:50 - 16:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+204</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+16:55 - 17:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+205</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:00 - 17:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+206</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:05 - 17:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+207</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:10 - 17:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+208</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:15 - 17:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+209</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:20 - 17:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+210</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:25 - 17:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+211</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:30 - 17:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+212</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:35 - 17:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+213</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:40 - 17:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+214</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:45 - 17:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+9</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+215</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:50 - 17:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+216</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+17:55 - 18:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+217</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:00 - 18:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+218</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:05 - 18:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+219</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:10 - 18:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+176</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+220</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:15 - 18:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+221</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:20 - 18:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+222</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:25 - 18:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+223</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:30 - 18:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+224</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:35 - 18:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+225</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:40 - 18:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+226</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:45 - 18:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+227</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:50 - 18:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+228</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+18:55 - 19:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+5</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+229</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:00 - 19:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+230</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:05 - 19:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+231</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:10 - 19:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+232</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:15 - 19:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+233</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:20 - 19:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+234</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:25 - 19:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+235</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:30 - 19:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+236</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:35 - 19:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+237</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:40 - 19:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+238</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:45 - 19:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+239</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:50 - 19:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+240</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+19:55 - 20:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+241</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:00 - 20:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+242</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:05 - 20:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+243</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:10 - 20:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+244</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:15 - 20:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+245</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:20 - 20:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+246</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:25 - 20:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+247</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:30 - 20:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+248</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:35 - 20:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+249</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:40 - 20:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+250</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:45 - 20:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+251</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:50 - 20:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+252</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+20:55 - 21:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+253</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:00 - 21:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+254</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:05 - 21:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+255</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:10 - 21:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+256</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:15 - 21:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+257</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:20 - 21:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+258</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:25 - 21:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+259</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:30 - 21:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+260</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:35 - 21:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+261</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:40 - 21:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+262</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:45 - 21:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+263</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:50 - 21:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+264</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+21:55 - 22:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+265</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:00 - 22:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+266</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:05 - 22:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+267</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:10 - 22:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+268</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:15 - 22:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+269</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:20 - 22:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+270</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:25 - 22:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+271</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:30 - 22:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+272</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:35 - 22:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+273</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:40 - 22:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+274</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:45 - 22:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+275</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:50 - 22:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+276</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+22:55 - 23:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+277</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:00 - 23:05</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+278</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:05 - 23:10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+279</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:10 - 23:15</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+280</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:15 - 23:20</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+281</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:20 - 23:25</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+282</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:25 - 23:30</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+283</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:30 - 23:35</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+284</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:35 - 23:40</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+10</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+285</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:40 - 23:45</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+7</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+4</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+6</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+286</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:45 - 23:50</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+287</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:50 - 23:55</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+2</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#e7e7e7">
+	<td align="right" ><font face="tahoma,verdana,helvetica" size="2">
+288</td>
+	<td align="left" ><font face="tahoma,verdana,helvetica" size="2">
+23:55 - 00:00</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#99cccc">
+<th>&nbsp; </th><th><font face="tahoma,verdana,helvetica" size="2">
+Average</th>	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+1</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+3</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+0</td>
+</tr>
+
+<tr bgcolor="#99cccc">
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+288</td>
+<th><font face="tahoma,verdana,helvetica" size="2">
+Totals</th>	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+210</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+501</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+883</td>
+	<td align="right"><font face="tahoma,verdana,helvetica" size="2">
+48</td>
+</tr>
+
+</table>
+</table>
+</table>
+<table border="0" cellspacing="0" cellpadding="2" width=600>
+<TD colspan=1 align=right valign=top>
+	<a href="TimeSlot.html#HELPCARD">
+	<img src="Help.gif" alt="Go the Help Card." border=0>
+	</a>
+</TD>
+</table>
+<br>
+
+<!-- Start-HelpCard -->
+
+<a name="HELPCARD"></a>
+<center>
+<table border="0" width="600" cellspacing="0" cellpadding="0">
+<tr>
+	<td bgcolor=black>
+<table border="0" width=100% cellspacing=1 cellpadding="0">
+<tr>
+	<td bgcolor=white>
+<table border="0" width=100% cellspacing=1 cellpadding="2" >
+<tr bgcolor="#999999">
+<th align=left><font face="tahoma,verdana,helvetica" size="2">
+<font size="3">Help Card: <b>Timeslot Analysis</b></font></th>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<TD colspan=1>
+	<table width=100% cellspacing=0 cellpadding=0><tr>
+		<TD colspan=1 align=left valign=top width=5%><img src="OverviewIcon.gif" alt="Report Overview"></TD>
+		<TD colspan=1 align=left width=95%><font face="tahoma,verdana,helvetica" size="2">This report shows traffic statistics for specific intervals of time, allowing broadcasters to identify peak timeslots. This facilitates the optimal scheduling of special events and placing of targeted advertising. 
+<br>
+<br></font></TD>
+	</tr></table>
+	</TD>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<TD colspan=1>
+	<table width=100% cellspacing=0 cellpadding=0><tr>
+		<TD colspan=1 align=left valign=top width=5%><img src="GraphIcon.gif" alt="Graph Description"></TD>
+		<TD colspan=1 align=left width=95%><font face="tahoma,verdana,helvetica" size="2"><b>Vertical axis:</b> Visitors.
+<br>The number of Visitors in the specified time period
+<br>
+<br><b>Horizontal axis:</b>  Time Stamp
+<br>Time of day the site was accessed
+<br>
+<br><b>Yellow line:</b> Average.
+<br>This line shows the floating average visitors during the report period.
+<br>
+<br><b>Red line (if present):</b>
+<br>HTTP errors (Page not found, server error, etc)
+<br>
+<br></font></TD>
+	</tr></table>
+	</TD>
+</tr>
+
+<tr bgcolor="#f4f4f4">
+	<TD colspan=1>
+	<table width=100% cellspacing=0 cellpadding=0><tr>
+		<TD colspan=1 align=left valign=top width=5%><img src="TableIcon.gif" alt="Table Description"></TD>
+		<TD colspan=1 align=left width=95%><font face="tahoma,verdana,helvetica" size="2"><b>Timestamp</b>
+<br>The period specified as the focus of this report. This period can be altered in Settings/Statistics/Statistics by selecting the Timeslot report from the Traffic group of reports and entering a time period in the Timeslot interval (minutes) field
+<br>
+<br><b>Visitors:</b>
+<br>Total number of unique visitors who participated in sessions during the corresponding period. Note that this figure represents a unique visitor count, not a unique daily visitor count (as a unique visitor for one period may return in another period). As such, the "Totals" value will be cumulative for the 24 hours and the overall total for individual rows may be more than in the Totals row..
+<br>
+<br><b>Sessions:</b>
+<br>Total number of sessions undertaken during the corresponding period. This number includes sessions undertaken by 'repeat' visitors. Note that he total of this column represents an overall session count for the entire period including those sessions overlapping time periods. For this reason, the total of this column may appear smaller than the figure when adding up each row individually.
+<br>
+<br><b>Clips:</b>
+<br>Number of pages viewed during the corresponding period.
+<br>
+<br><b>Errors:</b>
+<br>Number of server errors generated as a hits to pages during the corresponding period. The total number of errors in this report will not necessarily reflect the total number of errors in the log files, as errors that are not for pages (eg gifs) will not be included in the report.
+<br></font></TD>
+	</tr></table>
+	</TD>
+</tr>
+
+</table>
+</table>
+</table>
+<table border="0" cellspacing="0" cellpadding="2" width=600>
+<TD colspan=1 align=right valign=top>
+	<a href="TimeSlot.html">
+	<img src="Top.gif" alt="Go back to the top." border=0>
+	</a>
+</TD>
+</table>
+</center>
+
+<!-- End-HelpCard -->
+
+<br>
+</tr>
+<!-- ROW END -->
+</table>
+<P ALIGN=CENTER>
+<FONT SIZE=-2>
+Copyright &copy; <A HREF=http://www.quest.com/>Quest Software</A>
+, 1997-2002</FONT>
+</BODY></HTML>

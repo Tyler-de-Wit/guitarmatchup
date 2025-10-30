@@ -1,0 +1,167 @@
+
+<!-- Main -->
+<main id="contact-us-main">
+
+    <form action="" method="post" id="contactForm">
+        <fieldset>
+            <legend>Contact Us</legend>
+
+            <!-- First Name -->
+            <label for="firstName">First Name
+                <span id="firstNameSpan" class="errorSpanHidden">Enter your first name</span>
+                <span id="firstNameCheckmarkSpan" class="checkmarkSpanHidden"></span>
+            </label>
+            <input type="text" name="firstName" id="firstName">
+            <span id="firstNameTooltipSpan" class="tooltipHidden">Name cannot contain any special characters</span>
+            <br><br>
+
+            <!-- Last Name -->
+            <label for="lastName">Last Name
+                <span id="lastNameSpan" class="errorSpanHidden">Enter your last name</span>
+                <span id="lastNameCheckmarkSpan" class="checkmarkSpanHidden"></span>
+            </label>
+            <input type="text" name="lastName" id="lastName">
+            <span id="lastNameTooltipSpan" class="tooltipHidden">Name cannot contain any special characters</span>
+            <br><br>
+
+            <!-- Phone Number -->
+            <label for="phoneNumber">Phone Number
+                <span id="phoneNumberSpan" class="errorSpanHidden">Enter your phone number</span>
+                <span id="phoneNumberCheckmarkSpan" class="checkmarkSpanHidden"></span>
+            </label>
+            <input type="text" name="phoneNumber" id="phoneNumber">
+            <span id="phoneNumberTooltipSpan" class="tooltipHidden">Your phone number must be in the format: 0123 456 789</span>
+            <br><br>
+
+            <!-- Email -->
+            <label for="email">Email Address
+                <span id="emailAddressSpan" class="errorSpanHidden">Enter your email address</span>
+                <span id="emailAddressCheckmarkSpan" class="checkmarkSpanHidden"></span>
+            </label>
+            <input type="text" name="email" id="email">
+            <span id="emailAddressTooltipSpan" class="tooltipHidden">Your email must be in the format: email@domain.com</span>
+            <br><br>
+
+            <!-- Reason For Contact -->
+            <label for="contactReason">Contact Reason
+                <span id="contactReasonSpan" class="errorSpanHidden">Select your contact reason</span>
+                <span id="contactReasonCheckmarkSpan" class="checkmarkSpanHidden"></span>
+            </label>
+            <select name="contactReason" id="contactReason">
+                <option value="">Select your reason for contacting us</option>
+                <option value="guitarInquiry">Guitar related inquiry</option>
+                <option value="websiteProblem">Problem with the website</option>
+                <option value="businessInquiry">Business inquiry</option>
+                <option value="otherInquiry">Other</option>
+            </select>
+            <br><br>
+
+            <!-- Message Area -->
+            <label for="textArea">Message
+                <span id="messageSpan" class="errorSpanHidden">Enter your message</span>
+                <span id="messageCheckmarkSpan" class="checkmarkSpanHidden"></span>
+            </label>
+            <textarea name="textArea" id="textArea" placeholder="Enter your message here"></textarea>
+            <br>
+
+            <p>All fields are required</p>
+
+            <!-- Terms Button -->
+            <label for="termsCheckbox">I agree to the <a href="terms-and-conditions.php">terms and conditions</a></label>
+            <input type="checkbox" name="termsCheckbox" id="termsCheckbox">
+            <br>
+
+            <!-- Submit Button -->
+            <input type="hidden" name="action" value="upload">
+            <input type="submit" value="Submit" id="submit" name="submitButton">
+            <br>
+        </fieldset>
+    </form>
+
+    <!-- Contact Cards using Microformats -->
+    <aside id="contact-us-cards">
+
+        <!-- Card 1 -->
+        <aside id="hcard-calvin-andrew-marley" class="vcard">
+            <p class="fn n">
+            <p class="given-name">Calvin</p>
+            <p class="additional-name">Andrew</p>
+            <p class="family-name">Marley</p>
+            </p>
+            <aside class="org">GuitarMatchup</aside>
+            <a class="email" href="mailto:email">calvinmarley@guitarmatchup.com</a>
+            <aside class="tel">1800 384 738</aside>
+            <aside class="adr">
+                <aside class="street-address">12 Main Street</aside>
+                <p class="locality">Perth</p>
+                <p class="region">Western Australia</p>
+                <p class="postal-code">6017</p>
+                <p class="country-name">Australia</p>
+            </aside>
+        </aside>
+
+        <!-- Card 2 -->
+        <aside id="hcard-brendan-charles-huxley" class="vcard">
+            <p class="fn n">
+            <p class="given-name">Brendan</p>
+            <p class="additional-name">Charles</p>
+            <p class="family-name">Huxley</p>
+            </p>
+            <aside class="org">GuitarMatchup</aside>
+            <a class="email" href="mailto:email">brendanhuxley@guitarmatchup.com</a>
+            <aside class="tel">1800 813 654</aside>
+            <aside class="adr">
+                <aside class="street-address">12 Main Street</aside>
+                <p class="locality">Perth</p>
+                <p class="region">Western Australia</p>
+                <p class="postal-code">6017</p>
+                <p class="country-name">Australia</p>
+            </aside>
+        </aside>
+
+        <!-- Card 3 -->
+        <aside id="hcard-olivia-dorothy-keller" class="vcard">
+            <p class="fn n">
+            <p class="given-name">Olivia</p>
+            <p class="additional-name">Dorothy</p>
+            <p class="family-name">Keller</p>
+            </p>
+            <aside class="org">GuitarMatchup</aside>
+            <a class="email" href="mailto:email">oliviakeller@guitarmatchup.com</a>
+            <aside class="tel">1800 978 630</aside>
+            <aside class="adr">
+                <aside class="street-address">12 Main Street</aside>
+                <p class="locality">Perth</p>
+                <p class="region">Western Australia</p>
+                <p class="postal-code">6017</p>
+                <p class="country-name">Australia</p>
+            </aside>
+        </aside>
+
+        <!-- Card 4 -->
+        <aside id="hcard-paul-lorenzo-adams" class="vcard">
+            <p class="fn n">
+            <p class="given-name">Paul</p>
+            <p class="additional-name">Lorenzo</p>
+            <p class="family-name">Adams</p>
+            </p>
+            <aside class="org">GuitarMatchup</aside>
+            <a class="email" href="mailto:email">pauladams@guitarmatchup.com</a>
+            <aside class="tel">1800 846 501</aside>
+            <aside class="adr">
+                <aside class="street-address">12 Main Street</aside>
+                <p class="locality">Perth</p>
+                <p class="region">Western Australia</p>
+                <p class="postal-code">6017</p>
+                <p class="country-name">Australia</p>
+            </aside>
+        </aside>
+
+    </aside>
+
+    <!-- Google Map -->
+    <aside id="contact-us-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d32207.38465658013!2d115.8714979233388!3d-31.950469823370945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sau!4v1740988706877!5m2!1sen!2sau" width="800" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </aside>
+
+</main>

@@ -1,0 +1,443 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ------------------------- Error Page ------------------------- */
+#error-page-main h1 {
+    text-align: center;
+    margin: 0.5em;
+    font-size: 3em;
+}
+
+#error-page-main #error {
+    text-align: center;
+    margin: 2em;
+    font-size: 2em;
+}
+
+#error-page-main #return-link {
+    text-align: center;
+    margin: 2em;
+    font-size: 1em;
+}
+
+/* ------------------------- Login Page ------------------------- */
+#login-page-main {
+    display: grid;
+}
+
+#login-page-main #login-form {
+    justify-self: center;
+    align-self: center;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    padding: 1em;
+    margin-top: 150px;
+    width: 500px;
+}
+
+#login-page-main #login-form h1 {
+    text-align: center;
+    margin: 1em;
+    font-size: 2.2em;
+}
+
+#login-page-main #login-form p {
+    text-align: center;
+    margin: 1em;
+    font-size: 1.2em;
+}
+
+#login-page-main #login-form input[type=text],
+#login-page-main #login-form input[type=password] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #cccccc;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+#login-page-main #login-form input[type=submit] {
+    background-color: #04AA6D;
+    color: #ffffff;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+#login-page-main #login-form input[type=submit]:hover {
+    opacity: 80%;
+}
+
+/* ------------------------- Admin Home Page ------------------------- */
+#admin-home-page-main {
+    text-align: center;
+}
+
+#admin-home-page-main h1 {
+    margin: 1em;
+    font-size: 2.5em;
+}
+
+#admin-home-page-main a {
+    font-size: 1.5em;
+    background-color: #04AA6D;
+    color: #ffffff;
+    padding: 14px 20px;
+    border: 1px solid #000000;
+    cursor: pointer;
+    width: 100%;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#admin-home-page-main li {
+    margin: 3em;
+    list-style-type: none;
+}
+
+#admin-home-page-main input {
+    font-size: 1.5em;
+    background-color: #277dd9;
+    color: #ffffff;
+    padding: 14px 20px;
+    border: 1px solid #000000;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ------------------------- Manage Guitar Content Page ------------------------- */
+#content-form-main {
+    display: grid;
+}
+
+#content-form-main #logout-buttons {
+    text-align: center;
+    margin: 1em;
+    font-size: 1.2em;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    width: 500px;
+    margin: 20px auto;
+}
+
+#content-form-main #logout-buttons input {
+    font-size: 1em;
+    background-color: #277dd9;
+    color: #ffffff;
+    padding: 0.5em;
+    border: 1px solid #000000;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+#content-form-main #logout-buttons input:hover {
+    opacity: 80%;
+}
+
+#content-form-main #logout-buttons p {
+    margin: 5px;
+}
+
+#content-form-main table {
+    border-collapse: collapse;
+    margin-left: 8em;
+    margin-right: 8em;
+    margin-bottom: 4em;
+}
+
+#content-form-main #guitars-table input {
+    padding: 0.5em;
+    border-radius: 5px;
+}
+
+#content-form-main #guitars-table input:hover {
+    background-color: #ff0000;
+}
+
+#content-form-main #guitars-table td {
+    text-align: center;
+    padding: 0.5em;
+    border: 1px solid #000000;
+}
+
+#content-form-main #guitars-table th {
+    border: 2px solid #000000;
+}
+
+#content-form-main img {
+    margin: 0 auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px;
+    width: 150px;
+}
+
+#content-form-main img:hover {
+    box-shadow: 0 0 2px 1px rgba(0, 140, 186, 0.5); 
+}
+
+#content-form-main #content-upload-form {
+    justify-self: center;
+    align-self: center;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    padding: 1em;
+    width: 500px;
+}
+
+#content-form-main h1 {
+    text-align: center;
+    margin: 0.5em;
+    font-size: 2.2em;
+}
+
+#content-form-main #content-upload-form p {
+    text-align: center;
+    margin: 1em;
+    font-size: 1.2em;
+}
+
+#content-form-main #content-upload-form input {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #cccccc;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+#content-form-main #content-upload-form textarea {
+    width: 100%;
+    padding: 6px 10px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #cccccc;
+    box-sizing: border-box;
+    border-radius: 10px;
+    resize: none;
+    field-sizing: content;
+}
+
+#content-form-main #content-upload-form input[type=submit] {
+    background-color: #04AA6D;
+    color: #ffffff;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.2em;
+}
+
+#content-form-main #content-upload-form input[type=submit]:hover {
+    opacity: 80%;
+}
+
+/* ------------------------- Manage Authors Page ------------------------- */
+#manage-authors-main {
+    display: grid;
+}
+
+#manage-authors-main h1 {
+    text-align: center;
+    margin: 0.5em;
+    font-size: 2.2em;
+}
+
+#manage-authors-main #logout-buttons {
+    text-align: center;
+    margin: 1em;
+    font-size: 1.2em;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    width: 500px;
+    margin: 20px auto;
+}
+
+#manage-authors-main #logout-buttons input {
+    font-size: 1em;
+    background-color: #277dd9;
+    color: #ffffff;
+    padding: 0.5em;
+    border: 1px solid #000000;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+#manage-authors-main #logout-buttons input:hover {
+    opacity: 80%;
+}
+
+#manage-authors-main #logout-buttons p {
+    margin: 5px;
+}
+
+#manage-authors-main #edit-authors {
+    text-align: center;
+    margin: 1em;
+    font-size: 1.2em;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    width: 500px;
+    margin: 0px auto;
+}
+
+#manage-authors-main #edit-authors p {
+    margin: 1em;
+}
+
+#manage-authors-main #edit-authors input {
+    font-size: 0.7em;
+    padding: 0.5em;
+}
+
+#manage-authors-main #edit-authors #delete:hover {
+    background-color: #ff0000;
+}
+
+#manage-authors-main #edit-authors table {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#manage-authors-main #edit-authors table td {
+    margin: 1em;
+    font-size: 1.2em;
+}
+
+/* ------------------------- Edit Authors Page ------------------------- */
+#edit-authors-main {
+    display: grid;
+}
+
+#edit-authors-main h1 {
+    text-align: center;
+    margin: 0.5em;
+    font-size: 2.2em;
+}
+
+#edit-authors-main form {
+    text-align: center;
+    margin: 1em;
+    font-size: 1.2em;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    width: 800px;
+    margin: 20px auto;
+    padding: 1em;
+}
+
+#edit-authors-main form input[type=text],
+#edit-authors-main form input[type=password] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #cccccc;
+    box-sizing: border-box;
+    border-radius: 10px;
+    font-size: 1.2em;
+}
+
+#edit-authors-main #submit-button input {
+    font-size: 1em;
+    padding: 0.5em;
+    margin-top: 1em;
+
+    background-color: #04AA6D;
+    color: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#edit-authors-main form fieldset div {
+    display: grid;
+    grid-template-columns: 0.65fr 1fr;
+}
+
+#edit-authors-main form fieldset div p {
+    justify-self: left;
+}
+
+#edit-authors-main form fieldset div label {
+    justify-self: left;
+    margin-left: 5px;
+}
+
+/* ------------------------- Form Submissions Page ------------------------- */
+#form-submissions-main {
+    display: grid;
+}
+
+#form-submissions-main h1 {
+    text-align: center;
+    margin: 0.5em;
+    font-size: 2.2em;
+}
+
+#form-submissions-main #logout-buttons {
+    text-align: center;
+    margin: 1em;
+    font-size: 1.2em;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    width: 500px;
+    margin: 20px auto;
+}
+
+#form-submissions-main #logout-buttons input {
+    font-size: 1em;
+    background-color: #277dd9;
+    color: #ffffff;
+    padding: 0.5em;
+    border: 1px solid #000000;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+#form-submissions-main #logout-buttons input:hover {
+    opacity: 80%;
+}
+
+#form-submissions-main #logout-buttons p {
+    margin: 5px;
+}
+
+#form-submissions-main form blockquote p input {
+    font-size: 0.7em;
+    padding: 0.5em;
+}
+
+#form-submissions-main form blockquote p input:hover {
+    background-color: #ff0000;
+}
+
+#form-submissions-main form blockquote {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#form-submissions-main form blockquote p {
+    margin: 1em;
+    margin-left: 2em;
+    font-size: 1.1em;
+}
+
+#form-submissions-main form blockquote p span {
+    font-weight: bold;
+}

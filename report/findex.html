@@ -1,0 +1,326 @@
+<!--  define link1=<a href="%s.html">%s Report</a> -->
+<!--  define link2=<a href="%s.html" _arget=reportstat> %s </a><br>
+  -->
+<!--  define link3=<a href="%s.html">-->
+<!--  define thumblink2=<img src="%s_t.jpg" alt="%s report thumbnail" border="0"></a> -->
+
+
+<!-- copyimage="header_bg.jpg" -->
+<!-- copyimage="header_bgs.jpg" -->
+
+<html>
+<head>
+<title>Site Analysis Report</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta http-equiv="Expires" content="0">
+<style type="text/css">
+
+body
+{
+	font-size: 10px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	background-color: #ffffff;
+	text-align: left;
+	vertical-align: top;
+}
+
+a
+{
+color: #000000;
+}
+
+table
+{
+	font-size: 10px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	vertical-align: top;
+}
+
+td {	vertical-align: top;	}
+
+table.catTable
+{
+	width: 211;
+	vertical-align: top;
+}
+
+td.catLinkHead
+{
+	text-align: right;
+	font-weight: bold;
+	font-size: 12px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+a.topLink
+{
+	color: #ffffff;
+	text-decoration: none;
+}
+
+a.summHeader
+{
+	font-size: 11px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #ffffff;
+	text-align: left;
+}
+
+th.default
+{
+	text-align: left;
+	text-decoration: none;
+	font-size: 11px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	padding: 0.2em;
+	color: #000033;
+}
+
+
+
+td.catHeadLeft
+{
+	width: 280;
+	text-align: left;
+	background-color: #0099CC;
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+
+
+table.catBoxShell
+{
+	width: 199;
+	border-style: none;
+	border-top-width: 1;
+	border-bottom-width: 3;
+	border-left-width: 1;
+	border-right-width: 3;
+	border-color: #000066;
+	margin: 0px 0px;
+	vertical-align: top;
+}
+
+table.catBoxHead
+{
+	width: 211;
+	height: 15;
+	border-style: solid;
+	border-top-width: 0;
+	border-bottom-width: 1;
+	border-left-width: 0;
+	border-right-width: 0;
+	border-color: #000033;
+	margin: 0em;
+	background-color: #677cc6;
+	background-image: url(header_bg.jpg); background-repeat: repeat.jpg; 
+
+}
+
+
+td.catBoxTitle_A
+{
+	width: 196;
+	text-align: left;
+	font-size: 12px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+
+table.catBox
+{
+	width: 211;
+	border-style: solid;
+	/* border-width: 1, 3, 3, 1; */
+	border-top-width: 0;
+	border-bottom-width: 1;
+	border-left-width: 0;
+	border-right-width: 0;
+	border-color: #000066;
+	margin: 0em;
+	vertical-align: top;
+}
+
+table.catBox2
+{
+	width: 211;
+	border-style: solid;
+	border-top-width: 0;
+	border-bottom-width: 0;
+	border-left-width: 0;
+	border-right-width: 0;
+	border-color: #000066;
+	margin: 0em;
+	vertical-align: top;
+}
+
+td.cat_A
+{
+	width: 210;
+	text-align: left;
+	font-size: 11px;
+	font-family: Tohoma, Arial, Helvetica, sans-serif;
+	color: #000066;
+	padding: 0.2em;
+	vertical-align: top;
+}
+
+
+table.summMain
+{
+	width: 400;
+	padding: 0.0em;
+}
+
+table.summCatLink
+{
+	width: 180;
+	padding: 0.0em;
+}
+
+td.catLink
+{
+	width: 180;
+	text-align: right;
+	font-size: 11px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	color: #000033;
+	padding: 0.2em;
+	vertical-align: top;
+}
+
+
+</style>
+</head>
+
+<body>
+<div align="left"> <br>
+  <table class="catBoxShell">
+    <tr>
+      <td> 
+        <table class="catBoxHead">
+          <tr> 
+            <td class="catBoxTitle_A">Quick Links</td>
+          </tr>
+        </table>
+        <table class="catBox2">
+          <tr> 
+		  
+            <td class="cat_A">
+
+			<!-- if statReported=Summary-->
+			<B><I>Summary Details</I></B><br>
+              <A HREF=index.html                     >Summary</A><br>
+			<br>
+			
+
+			
+
+			
+
+			 <B><I>Server</I></B><br>
+              <a href="Pages.html" _arget=reportstat> Pages </a><br>
+  <a href="PagesHistory.html" _arget=reportstat> Pages History </a><br>
+  <a href="Pages(LeastVisited).html" _arget=reportstat> Pages Least Visited </a><br>
+  <a href="EntryPages.html" _arget=reportstat> Entry Pages </a><br>
+  <a href="EntryPagesHistory.html" _arget=reportstat> Entry Pages History </a><br>
+  <a href="ExitPages.html" _arget=reportstat> Exit Pages </a><br>
+  <a href="ExitPagesHistory.html" _arget=reportstat> Exit Pages History </a><br>
+  <a href="Directories.html" _arget=reportstat> Directories </a><br>
+  <a href="TopLevelDirectories.html" _arget=reportstat> Top Level Directories </a><br>
+  <a href="TopLevelDirectoriesHistory.html" _arget=reportstat> Top Level Directories History </a><br>
+  <a href="URLs.html" _arget=reportstat> URLs </a><br>
+  <a href="MeanPath.html" _arget=reportstat> Mean Paths </a><br>
+  <a href="FileTypes.html" _arget=reportstat> File Types </a><br>
+   
+			<br>
+			
+
+			 <B><I>Demographics</I></B><br>
+              <a href="Visitors.html" _arget=reportstat> Visitors </a><br>
+  <a href="VisitorsHistory.html" _arget=reportstat> Visitors History </a><br>
+  <a href="VisitorsClickStream.html" _arget=reportstat> Visitors Click Stream </a><br>
+  <a href="AuthenticatedUsers.html" _arget=reportstat> Authenticated Users </a><br>
+  <a href="AuthenticatedUsersHistory.html" _arget=reportstat> Authenticated Users History </a><br>
+  <a href="AuthenticatedUsersClickStream.html" _arget=reportstat> Authenticated Users Click Stream </a><br>
+  <a href="Domains.html" _arget=reportstat> Domains </a><br>
+  <a href="Countries.html" _arget=reportstat> Countries </a><br>
+  <a href="WorldRegion.html" _arget=reportstat> World Regions </a><br>
+  <a href="Organizations.html" _arget=reportstat> Organizations </a><br>
+  <a href="SessionDistribution.html" _arget=reportstat> Session Distribution </a><br>
+   
+			<br>
+			
+
+			 <B><I>Diagnostic</I></B><br>
+              <a href="ServerErrors.html" _arget=reportstat> Server Errors </a><br>
+  <a href="ServerErrorsHistory.html" _arget=reportstat> Server Errors History </a><br>
+  <a href="FailedURLs.html" _arget=reportstat> Failed URLs </a><br>
+  <a href="FailedURLsHistory.html" _arget=reportstat> Failed URLs History </a><br>
+  <a href="PagesContainingBrokenLinks.html" _arget=reportstat> Pages Containing Broken Links </a><br>
+   
+			<br>
+			
+
+			 <B><I>Marketing</I></B><br>
+              <a href="Circulation.html" _arget=reportstat> Circulation Frequency </a><br>
+  <a href="Loyalty.html" _arget=reportstat> Loyalty </a><br>
+  <a href="TimeOnline.html" _arget=reportstat> Time Online </a><br>
+   
+			<br>
+			
+
+			
+
+			 <B><I>Traffic</I></B><br>
+              <a href="Hourly.html" _arget=reportstat> Hourly </a><br>
+  <a href="HourlyHistory.html" _arget=reportstat> Hourly History </a><br>
+  <a href="Daily.html" _arget=reportstat> Daily </a><br>
+  <a href="Weekly.html" _arget=reportstat> Weekly </a><br>
+  <a href="TimeSlot.html" _arget=reportstat> Timeslot Analysis </a><br>
+   
+			<br>
+			
+
+			 <B><I>Referrals</I></B><br>
+              <a href="ReferralURLs.html" _arget=reportstat> Referrals </a><br>
+  <a href="ReferralSites.html" _arget=reportstat> Referral Sites </a><br>
+  <a href="ReferralSitesHistory.html" _arget=reportstat> Referral Sites History </a><br>
+   
+			<br>
+			
+
+			 <B><I>Systems</I></B><br>
+              <a href="Browsers.html" _arget=reportstat> Browsers </a><br>
+  <a href="BrowsersHistory.html" _arget=reportstat> Browsers History </a><br>
+  <a href="Browsers-OperatingSystems.html" _arget=reportstat> Browsers / Operating Systems </a><br>
+  <a href="OperatingSystems.html" _arget=reportstat> Operating Systems </a><br>
+  <a href="OperatingSystemsHistory.html" _arget=reportstat> Operating Systems History </a><br>
+  <a href="UnrecognizedAgents.html" _arget=reportstat> Unrecognized Agents </a><br>
+   
+			<br>
+			
+
+			
+
+
+              
+              </td>
+          </tr>
+          <!-- END DETAILED CLUSTERS REPORTS SECTION --> 
+        </table>
+        </tr>
+  </table>
+  <br>
+</div>
+<p align="left"> Copyright &copy; <a href="http://www.quest.com/">Quest Software</a><BR> 
+  1997-2002. 
+</body>
+</html>
+
